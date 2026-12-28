@@ -16,37 +16,27 @@
 - **Score:** **4 / 4** (hardware basics, OS & file management, command-line `cd`, digital safety).
 - Full record: [baseline_results/domain3_baseline_assessment.md](baseline_results/domain3_baseline_assessment.md)
 
-## Folder Structure
+## Repository Structure
 ```text
 bhakeya-snapdragon-ai-lab/
-├── README.md
-├── .gitignore
-├── project_log.md
-├── week1_learning_report.md
 ├── baseline_results/
 │   └── domain3_baseline_assessment.md
-├── notes/
-│   ├── hardware_os_file_basics.md
+├── programming_exercises/
 │   ├── command_line_practice.md
+│   ├── hardware_os_file_basics.md
+│   ├── project_log.md
 │   └── tools_and_digital_safety.md
-└── evidence/
-    └── domain-3-snapdragon-ai-lab/
-        ├── README.md
-        └── cli_verification.txt
+└── README.md
 ```
 
-## Completed Activities
-- [x] Recorded Domain 3 baseline assessment (`4 / 4`)
-- [x] Created `project_log.md`
-- [x] Wrote notes on hardware, OS, and file management
-- [x] Wrote PowerShell command-line practice notes
-- [x] Recorded installed tools and digital safety rules
-- [x] Prepared `week1_learning_report.md` and `evidence/` checklist
-- [x] Created and published GitHub repository (`bhakeya-snapdragon-ai-lab`)
-- [ ] Add genuine screenshots to `evidence/domain-3-snapdragon-ai-lab/`
+## Tools Verified
+- **Operating System:** Windows 11 (AMD64)
+- **VS Code:** `1.151.1`
+- **Git:** `2.56.1.windows.2`
+- **Python:** `3.15.0`
 
 ## Security Note
 No passwords, API keys, OTPs, or GitHub tokens are stored in this repository.
 
 ## Assistance Disclosure
-AI assistance was used to structure folders, format notes and tables, and run local verification checks.
+AI assistance was used to structure repository files, format notes and tables, and run local verification checks.
